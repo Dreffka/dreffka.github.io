@@ -1,0 +1,5 @@
+# app-ads.txt for apps published by Dreffka (Gears & Cogs: Clockwork Puzzle, Scorro)
+OWNERDOMAIN=dreffka.github.io
+
+# Google AdMob (bidding in Unity LevelPlay mediation)
+google.com, pub-5822439838757964, DIRECT, f08c47fec0942fa0
